@@ -28,138 +28,150 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button1 = new Button();
-            button2 = new Button();
-            button3 = new Button();
-            button4 = new Button();
-            button5 = new Button();
-            button6 = new Button();
-            button7 = new Button();
-            button8 = new Button();
-            button9 = new Button();
-            button10 = new Button();
-            button11 = new Button();
-            button12 = new Button();
+            button_7 = new Button();
+            button_8 = new Button();
+            button_9 = new Button();
+            button_4 = new Button();
+            button_5 = new Button();
+            button_6 = new Button();
+            button_1 = new Button();
+            button_2 = new Button();
+            button_3 = new Button();
+            button_tambah = new Button();
+            button_0 = new Button();
+            button_equals = new Button();
             label1 = new Label();
             SuspendLayout();
             // 
-            // button1
+            // button_7
             // 
-            button1.Location = new Point(255, 133);
-            button1.Name = "button1";
-            button1.Size = new Size(94, 29);
-            button1.TabIndex = 0;
-            button1.Text = "7";
-            button1.UseVisualStyleBackColor = true;
+            button_7.Location = new Point(255, 133);
+            button_7.Name = "button_7";
+            button_7.Size = new Size(94, 29);
+            button_7.TabIndex = 0;
+            button_7.Text = "7";
+            button_7.UseVisualStyleBackColor = true;
+            button_7.Click += button_7_Click;
             // 
-            // button2
+            // button_8
             // 
-            button2.Location = new Point(365, 133);
-            button2.Name = "button2";
-            button2.Size = new Size(94, 29);
-            button2.TabIndex = 1;
-            button2.Text = "8";
-            button2.UseVisualStyleBackColor = true;
+            button_8.Location = new Point(365, 133);
+            button_8.Name = "button_8";
+            button_8.Size = new Size(94, 29);
+            button_8.TabIndex = 1;
+            button_8.Text = "8";
+            button_8.UseVisualStyleBackColor = true;
+            button_8.Click += button_8_Click;
             // 
-            // button3
+            // button_9
             // 
-            button3.Location = new Point(486, 133);
-            button3.Name = "button3";
-            button3.Size = new Size(94, 29);
-            button3.TabIndex = 2;
-            button3.Text = "9";
-            button3.UseVisualStyleBackColor = true;
+            button_9.Location = new Point(486, 133);
+            button_9.Name = "button_9";
+            button_9.Size = new Size(94, 29);
+            button_9.TabIndex = 2;
+            button_9.Text = "9";
+            button_9.UseVisualStyleBackColor = true;
+            button_9.Click += button_9_Click;
             // 
-            // button4
+            // button_4
             // 
-            button4.Location = new Point(255, 185);
-            button4.Name = "button4";
-            button4.Size = new Size(94, 29);
-            button4.TabIndex = 3;
-            button4.Text = "4";
-            button4.UseVisualStyleBackColor = true;
+            button_4.Location = new Point(255, 185);
+            button_4.Name = "button_4";
+            button_4.Size = new Size(94, 29);
+            button_4.TabIndex = 3;
+            button_4.Text = "4";
+            button_4.UseVisualStyleBackColor = true;
+            button_4.Click += button_4_Click;
             // 
-            // button5
+            // button_5
             // 
-            button5.Location = new Point(365, 185);
-            button5.Name = "button5";
-            button5.Size = new Size(94, 29);
-            button5.TabIndex = 4;
-            button5.Text = "5";
-            button5.UseVisualStyleBackColor = true;
+            button_5.Location = new Point(365, 185);
+            button_5.Name = "button_5";
+            button_5.Size = new Size(94, 29);
+            button_5.TabIndex = 4;
+            button_5.Text = "5";
+            button_5.UseVisualStyleBackColor = true;
+            button_5.Click += button_5_Click;
             // 
-            // button6
+            // button_6
             // 
-            button6.Location = new Point(486, 185);
-            button6.Name = "button6";
-            button6.Size = new Size(94, 29);
-            button6.TabIndex = 5;
-            button6.Text = "6";
-            button6.UseVisualStyleBackColor = true;
+            button_6.Location = new Point(486, 185);
+            button_6.Name = "button_6";
+            button_6.Size = new Size(94, 29);
+            button_6.TabIndex = 5;
+            button_6.Text = "6";
+            button_6.UseVisualStyleBackColor = true;
+            button_6.Click += button_6_Click;
             // 
-            // button7
+            // button_1
             // 
-            button7.Location = new Point(255, 239);
-            button7.Name = "button7";
-            button7.Size = new Size(94, 29);
-            button7.TabIndex = 6;
-            button7.Text = "1";
-            button7.UseVisualStyleBackColor = true;
+            button_1.Location = new Point(255, 239);
+            button_1.Name = "button_1";
+            button_1.Size = new Size(94, 29);
+            button_1.TabIndex = 6;
+            button_1.Text = "1";
+            button_1.UseVisualStyleBackColor = true;
+            button_1.Click += button7_Click;
             // 
-            // button8
+            // button_2
             // 
-            button8.Location = new Point(365, 239);
-            button8.Name = "button8";
-            button8.Size = new Size(94, 29);
-            button8.TabIndex = 7;
-            button8.Text = "2";
-            button8.UseVisualStyleBackColor = true;
+            button_2.Location = new Point(365, 239);
+            button_2.Name = "button_2";
+            button_2.Size = new Size(94, 29);
+            button_2.TabIndex = 7;
+            button_2.Text = "2";
+            button_2.UseVisualStyleBackColor = true;
+            button_2.Click += button_2_Click;
             // 
-            // button9
+            // button_3
             // 
-            button9.Location = new Point(486, 239);
-            button9.Name = "button9";
-            button9.Size = new Size(94, 29);
-            button9.TabIndex = 8;
-            button9.Text = "3";
-            button9.UseVisualStyleBackColor = true;
+            button_3.Location = new Point(486, 239);
+            button_3.Name = "button_3";
+            button_3.Size = new Size(94, 29);
+            button_3.TabIndex = 8;
+            button_3.Text = "3";
+            button_3.UseVisualStyleBackColor = true;
+            button_3.Click += button_3_Click;
             // 
-            // button10
+            // button_tambah
             // 
-            button10.Location = new Point(255, 288);
-            button10.Name = "button10";
-            button10.Size = new Size(94, 29);
-            button10.TabIndex = 9;
-            button10.Text = "+";
-            button10.UseVisualStyleBackColor = true;
+            button_tambah.Location = new Point(255, 288);
+            button_tambah.Name = "button_tambah";
+            button_tambah.Size = new Size(94, 29);
+            button_tambah.TabIndex = 9;
+            button_tambah.Text = "+";
+            button_tambah.UseVisualStyleBackColor = true;
+            button_tambah.Click += button_tambah_Click;
             // 
-            // button11
+            // button_0
             // 
-            button11.Location = new Point(365, 288);
-            button11.Name = "button11";
-            button11.Size = new Size(94, 29);
-            button11.TabIndex = 10;
-            button11.Text = "0";
-            button11.UseVisualStyleBackColor = true;
+            button_0.Location = new Point(365, 288);
+            button_0.Name = "button_0";
+            button_0.Size = new Size(94, 29);
+            button_0.TabIndex = 10;
+            button_0.Text = "0";
+            button_0.UseVisualStyleBackColor = true;
+            button_0.Click += button_0_Click;
             // 
-            // button12
+            // button_equals
             // 
-            button12.Location = new Point(486, 288);
-            button12.Name = "button12";
-            button12.Size = new Size(94, 29);
-            button12.TabIndex = 11;
-            button12.Text = "=";
-            button12.UseVisualStyleBackColor = true;
+            button_equals.Location = new Point(486, 288);
+            button_equals.Name = "button_equals";
+            button_equals.Size = new Size(94, 29);
+            button_equals.TabIndex = 11;
+            button_equals.Text = "=";
+            button_equals.UseVisualStyleBackColor = true;
+            button_equals.Click += button12_Click;
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.BorderStyle = BorderStyle.FixedSingle;
-            label1.Location = new Point(387, 82);
+            label1.Location = new Point(255, 90);
             label1.Name = "label1";
-            label1.Size = new Size(55, 22);
+            label1.Size = new Size(2, 22);
             label1.TabIndex = 12;
-            label1.Text = "output";
+            label1.Click += label1_Click;
             // 
             // Form1
             // 
@@ -167,38 +179,39 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
             Controls.Add(label1);
-            Controls.Add(button12);
-            Controls.Add(button11);
-            Controls.Add(button10);
-            Controls.Add(button9);
-            Controls.Add(button8);
-            Controls.Add(button7);
-            Controls.Add(button6);
-            Controls.Add(button5);
-            Controls.Add(button4);
-            Controls.Add(button3);
-            Controls.Add(button2);
-            Controls.Add(button1);
+            Controls.Add(button_equals);
+            Controls.Add(button_0);
+            Controls.Add(button_tambah);
+            Controls.Add(button_3);
+            Controls.Add(button_2);
+            Controls.Add(button_1);
+            Controls.Add(button_6);
+            Controls.Add(button_5);
+            Controls.Add(button_4);
+            Controls.Add(button_9);
+            Controls.Add(button_8);
+            Controls.Add(button_7);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private Button button1;
-        private Button button2;
-        private Button button3;
-        private Button button4;
-        private Button button5;
-        private Button button6;
-        private Button button7;
-        private Button button8;
-        private Button button9;
-        private Button button10;
-        private Button button11;
-        private Button button12;
+        private Button button_7;
+        private Button button_8;
+        private Button button_9;
+        private Button button_4;
+        private Button button_5;
+        private Button button_6;
+        private Button button_1;
+        private Button button_2;
+        private Button button_3;
+        private Button button_tambah;
+        private Button button_0;
+        private Button button_equals;
         private Label label1;
     }
 }
